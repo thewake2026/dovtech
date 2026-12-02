@@ -1,15 +1,15 @@
-# CHANGE THIS to your GitHub username/repository-name
 backend:
   name: github
   repo: thewake2026/dovtech
   branch: main
 
+site_url: https://dovtech.vercel.app
 media_folder: images/uploads
-public_folder: images/uploads
+public_folder: /images/uploads
 
 collections:
   - name: site
-    label: Website content
+    label: Website
     files:
       - name: content
         label: Everything on the site
@@ -17,16 +17,19 @@ collections:
         format: json
         fields:
           - label: Contact details
-            name: contact
+            name: site
             widget: object
             fields:
-              - { label: WhatsApp number (digits only, with country code), name: whatsapp, widget: string }
+              - { label: Website address (do not change), name: url, widget: string }
               - { label: Email, name: email, widget: string }
+              - { label: WhatsApp number (digits only, with country code), name: whatsapp, widget: string }
+              - { label: WhatsApp number as shown on the site, name: whatsapp_display, widget: string }
           - label: Home page top section
             name: hero
             widget: object
             fields:
-              - { label: Headline, name: headline, widget: string }
+              - { label: Headline (first part), name: headline, widget: string }
+              - { label: Headline (highlighted gold part), name: accent, widget: string }
               - { label: Short description, name: sub, widget: text }
           - label: Services
             name: services
@@ -34,41 +37,44 @@ collections:
             summary: "{{fields.title}}"
             fields:
               - { label: Name, name: title, widget: string }
-              - label: Animated icon
-                name: icon
-                widget: select
-                options: [sq, ci, ln, gr, ph, rg]
-              - { label: One-line summary, name: summary, widget: text }
-              - { label: Who it is for, name: who, widget: text }
-              - label: What you get
-                name: includes
-                widget: list
-                field: { label: Item, name: item, widget: string }
-          - label: Portfolio projects
+              - { label: Animated icon, name: icon, widget: select, options: [{label: Spinning square, value: i1}, {label: Pulsing circle, value: i2}, {label: Growing line, value: i3}, {label: Blinking grid, value: i4}, {label: Floating phone, value: i5}, {label: Spinning ring, value: i6}] }
+              - { label: Description, name: text, widget: text }
+          - label: Projects (each one gets its own page automatically)
             name: projects
             widget: list
             summary: "{{fields.title}}"
             fields:
-              - { label: Title, name: title, widget: string }
-              - { label: Link name (lowercase, no spaces, use dashes), name: slug, widget: string }
-              - { label: Category (example, Web app, Website, Product), name: category, widget: string }
-              - { label: Short summary, name: summary, widget: text }
+              - { label: Project name, name: title, widget: string }
+              - { label: Page name (lowercase, dashes, no spaces. Example, my-project), name: slug, widget: string }
+              - { label: Label, name: tag, widget: select, options: ["Client build", "Own product"] }
+              - { label: Label line on the project page, name: kind, widget: string, hint: "Example, Client build · Ordering system" }
               - { label: Cover image, name: cover, widget: image, required: false }
+              - { label: Live website link, name: url, widget: string }
+              - { label: Short summary, name: card, widget: text }
               - { label: The problem, name: problem, widget: text }
-              - { label: What I built, name: solution, widget: text }
-              - { label: Result (optional), name: result, widget: text, required: false }
-              - { label: Live link (optional), name: link, widget: string, required: false }
-              - label: More images
-                name: gallery
+              - label: What was built
+                name: built
                 widget: list
-                required: false
-                fields:
-                  - { label: Image, name: image, widget: image }
-                  - { label: Caption, name: caption, widget: string, required: false }
-          - label: About page
+                field: { label: Item, name: item, widget: string }
+              - { label: Client testimonial (optional), name: quote, widget: text, required: false }
+              - { label: Testimonial author (optional), name: quote_author, widget: string, required: false }
+          - label: About section
             name: about
             widget: object
             fields:
-              - { label: Title, name: title, widget: string }
-              - { label: Your photo, name: photo, widget: image, required: false }
-              - { label: Your story (leave a blank line between paragraphs), name: story, widget: text }
+              - { label: Heading, name: heading, widget: string }
+              - { label: First paragraph, name: p1, widget: text }
+              - { label: Second paragraph, name: p2, widget: text }
+              - label: Facts
+                name: facts
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Text, name: text, widget: string }
+          - label: Contact section
+            name: contact
+            widget: object
+            fields:
+              - { label: Heading, name: heading, widget: string }
+              - { label: Text under the heading, name: sub, widget: text }

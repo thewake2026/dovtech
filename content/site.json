@@ -1,49 +1,55 @@
 {
-  "contact": { "whatsapp": "2349070572150", "email": "dovtechagency@gmail.com" },
+  "site": {
+    "url": "https://dovtech.vercel.app",
+    "email": "dovtechagency@gmail.com",
+    "whatsapp": "2348153157447",
+    "whatsapp_display": "+234 815 315 7447"
+  },
   "hero": {
-    "headline": "Stop running your business from notebooks and WhatsApp chats.",
-    "sub": "I build simple, working websites and apps for business owners: a place to show your products, take orders, and track everything in one place."
+    "headline": "Websites, apps, and order systems that make your",
+    "accent": "business run itself.",
+    "sub": "DOVTECH AGENCY designs and builds custom websites, web apps, and order-tracking systems for growing businesses, anywhere in the world."
   },
   "services": [
-    { "title": "Business websites", "icon": "sq", "summary": "A clean site that shows who you are and what you sell, so people trust you before they message you.",
-      "who": "Business owners who only have Instagram or WhatsApp today and want to look more serious.",
-      "includes": ["Home, about, products and contact pages", "Works well on phones", "Your logo, colours and photos", "A WhatsApp button so customers reach you fast"] },
-    { "title": "Online store and ordering", "icon": "ci", "summary": "Customers see your products, pick what they want, and order without a long back-and-forth chat.",
-      "who": "Sellers of food, fashion, farm produce, or anything people order repeatedly.",
-      "includes": ["Product pages with photos and prices", "A simple cart and order form", "Order details sent to you on WhatsApp", "Payment setup where needed"] },
-    { "title": "Order tracking", "icon": "ln", "summary": "Customers see the status of their order. You update it with one tap.",
-      "who": "Businesses tired of answering “Is my order ready?” all day.",
-      "includes": ["Order numbers for every customer", "Clear stages: received, preparing, on the way, delivered", "One-tap updates for you"] },
-    { "title": "Owner dashboard", "icon": "gr", "summary": "All your orders, customers, and sales in one simple place.",
-      "who": "Owners who want to stop guessing what is selling and who has paid.",
-      "includes": ["One list of every order", "Customer list", "Simple sales totals", "Built to be easy, not complicated"] },
-    { "title": "Mobile apps", "icon": "ph", "summary": "For businesses ready to put their system on their customers’ phones.",
-      "who": "Businesses with repeat customers who would use an app regularly.",
-      "includes": ["Planning what the app should do", "Design and build", "Help with launching"] },
-    { "title": "Design and marketing support", "icon": "rg", "summary": "Logos, social media graphics, and content, so your business looks good while it runs well.",
-      "who": "Businesses that need a consistent look across their website and social pages.",
-      "includes": ["Logo and brand colours", "Social media graphics", "Content ideas and strategy"] }
+    { "icon": "i1", "title": "Custom websites", "text": "Fast, mobile-first sites that explain what you do and turn visitors into enquiries." },
+    { "icon": "i2", "title": "Online ordering systems", "text": "A menu or catalogue, a basket, and orders that land in one place." },
+    { "icon": "i3", "title": "Order tracking", "text": "Customers see the status of their order. You update it with one tap." },
+    { "icon": "i4", "title": "Admin dashboards", "text": "Orders, customers, and sales in one simple view." },
+    { "icon": "i5", "title": "Installable web apps", "text": "Apps that work like native apps on a phone, without waiting on app stores." },
+    { "icon": "i6", "title": "Design and branding", "text": "Logos, social graphics, and a consistent look across everything you put out." }
   ],
   "projects": [
-    { "title": "Freelancer CRM", "slug": "freelancer-crm", "category": "Product", "cover": "",
-      "summary": "A system that helps freelancers keep track of clients, projects, and payments in one place.",
-      "problem": "Many freelancers manage clients and payments across chats, notes, and memory, and things get missed.",
-      "solution": "I built a Freelancer CRM that puts clients, projects, and payments in one organised place.",
-      "result": "", "link": "", "gallery": [] },
-    { "title": "Content Creator OS", "slug": "content-creator-os", "category": "Product", "cover": "",
-      "summary": "A system that helps creators plan, organise, and stay consistent with their content.",
-      "problem": "Creators often know what to post but struggle to stay organised and consistent.",
-      "solution": "I built a Content Creator OS that helps creators plan and organise their content in one system.",
-      "result": "", "link": "", "gallery": [] },
-    { "title": "Author Growth HQ", "slug": "author-growth-hq", "category": "Website", "cover": "",
-      "summary": "My website and work with first-time and self-published authors, helping them get clear and get seen.",
-      "problem": "First-time authors often finish a book and then have no clear guidance on publishing and being found.",
-      "solution": "I built Author Growth HQ as a home for clear, practical author guidance and services.",
-      "result": "", "link": "https://authorgrowthhq.com", "gallery": [] }
+    { "title": "Prestigious Bakes", "slug": "prestigious-bakes", "tag": "Client build", "kind": "Client build · Ordering system",
+      "cover": "https://prestigious-bakes.vercel.app/og.jpg", "url": "https://prestigious-bakes.vercel.app",
+      "card": "An online menu, order basket, order tracking, and admin dashboard for a bakery that was taking orders by chat.",
+      "problem": "The bakery sold cakes and small chops, and orders came in through chat messages. That made it easy to lose track of who ordered what, and customers had no way to check on their order.",
+      "built": ["An online menu with an order basket", "Order tracking, so customers can follow their order", "An admin dashboard where the owner manages every order", "Mobile-first design that can be installed on a phone"],
+      "quote": "", "quote_author": "" },
+    { "title": "The Wake", "slug": "the-wake", "tag": "Own product", "kind": "Own product · Mobile-first app",
+      "cover": "", "url": "https://thewake.lovable.app",
+      "card": "A private reflection app for young people aged 15 to 25, with guided questions, pattern recognition, and audio sessions.",
+      "problem": "Young people carry a lot on their minds and rarely have a simple, private place to think it through.",
+      "built": ["One guided question at a time", "Pattern recognition across your entries", "Audio sessions to listen to", "A private-by-design experience"],
+      "quote": "", "quote_author": "" },
+    { "title": "TeensThrive", "slug": "teensthrive", "tag": "Own product", "kind": "Own product · Community and events platform",
+      "cover": "https://teensthrive.lovable.app/assets/hero-teens-BxR_VJUf.jpg", "url": "https://teensthrive.lovable.app",
+      "card": "A community and events site with event registration, a countdown, an anonymous Q&A, and an admin area.",
+      "problem": "A youth community needs one place for its events, sign-ups, and questions, without everything living in group chats.",
+      "built": ["Event registration with a countdown", "An anonymous Q&A", "Announcements and community content", "An admin login to manage everything"],
+      "quote": "", "quote_author": "" }
   ],
   "about": {
-    "title": "Hi, I’m Victor.",
-    "photo": "",
-    "story": "I help people and businesses grow, whether that’s building systems for business owners, helping authors reach readers, or building communities.\n\nI care about solving real problems in simple ways, not building complicated things nobody uses. If you can explain your problem to me in plain words, I can build something that fixes it.\n\nDOV TECH is where I do that work."
+    "heading": "Hi, I’m Victor.",
+    "p1": "I’m the founder of DOVTECH AGENCY. I build websites, apps, and order systems for businesses, and I use the same skills on my own products: The Wake, a reflection app, and TeensThrive, a community and events platform.",
+    "p2": "I care about solving real problems in simple ways, not building complicated things nobody uses. If you can explain your problem in plain words, I can build something that fixes it.",
+    "facts": [
+      { "title": "Remote-first", "text": "Working with businesses across time zones." },
+      { "title": "Mobile-first", "text": "Built and tested on phones before anything else." },
+      { "title": "Plain-English updates", "text": "No jargon, no disappearing." }
+    ]
+  },
+  "contact": {
+    "heading": "Let’s build something that works.",
+    "sub": "Tell us what you sell and what is slowing you down. We’ll reply by email."
   }
 }
